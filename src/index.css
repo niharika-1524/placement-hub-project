@@ -1,0 +1,36 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --primary: #7357e8;
+  --primary-soft: #efebfd;
+  --bg: #f7f8fc;
+  --card: #ffffff;
+  --text: #26234a;
+  --muted: #696783;
+  --border: #e9e8f2;
+  --shadow: 0 4px 16px rgba(38, 35, 74, 0.05);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --primary-soft: #2e2856;
+  --bg: #14131f;
+  --card: #1d1c2b;
+  --text: #ecebf7;
+  --muted: #a5a3bd;
+  --border: #302f45;
+  color-scheme: dark;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+a { text-decoration: none; color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; border: none; background: none; }
+svg { flex-shrink: 0; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }

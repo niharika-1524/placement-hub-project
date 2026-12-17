@@ -1,0 +1,6 @@
+.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.chips li { display: flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-weight: 600; font-size: 14px; }
+.chips button { display: flex; color: inherit; }
+.file-btn { position: relative; cursor: pointer; }
+.file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.file-btn:focus-within { outline: 2px solid var(--text); outline-offset: 2px; }

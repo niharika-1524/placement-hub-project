@@ -1,0 +1,22 @@
+{
+  "applications": [
+    { "id": "a1", "company": "Nimbus Labs", "role": "Frontend Developer", "location": "Bengaluru", "salary": "8 LPA", "dayOffset": -3, "status": "Interview", "description": "Build React interfaces for an analytics product." },
+    { "id": "a2", "company": "CodeCraft", "role": "React Intern", "location": "Remote", "salary": "25,000 per month", "dayOffset": -8, "status": "Online Assessment", "description": "Six month internship on the web team." },
+    { "id": "a3", "company": "PixelWorks", "role": "UI Engineer", "location": "Pune", "salary": "7 LPA", "dayOffset": -20, "status": "Applied", "description": "" },
+    { "id": "a4", "company": "DataNest", "role": "Software Engineer", "location": "Hyderabad", "salary": "10 LPA", "dayOffset": -35, "status": "Selected", "description": "" },
+    { "id": "a5", "company": "CloudPeak", "role": "Full Stack Developer", "location": "Chennai", "salary": "9 LPA", "dayOffset": -50, "status": "Rejected", "description": "" }
+  ],
+  "interviews": [
+    { "id": "i1", "company": "Nimbus Labs", "role": "Frontend Developer", "dayOffset": 2, "time": "10:00", "round": "Technical", "type": "Online", "status": "Scheduled", "notes": "Revise React hooks and closures.", "feedback": "" },
+    { "id": "i2", "company": "DataNest", "role": "Software Engineer", "dayOffset": -36, "time": "14:30", "round": "HR", "type": "Online", "status": "Completed", "notes": "", "feedback": "Went well." }
+  ],
+  "tasks": [
+    { "id": "t1", "title": "Solve 20 array problems", "subject": "DSA", "dayOffset": 5, "completed": false },
+    { "id": "t2", "title": "Percentages and ratios", "subject": "Aptitude", "dayOffset": -2, "completed": true },
+    { "id": "t3", "title": "DBMS normalization", "subject": "Core CS", "dayOffset": 7, "completed": false },
+    { "id": "t4", "title": "Promises and async/await", "subject": "JavaScript", "dayOffset": -1, "completed": true },
+    { "id": "t5", "title": "Context and useReducer", "subject": "React", "dayOffset": 3, "completed": false },
+    { "id": "t6", "title": "Deploy portfolio project", "subject": "Projects", "dayOffset": 10, "completed": false },
+    { "id": "t7", "title": "Practise self introduction", "subject": "Communication", "dayOffset": 1, "completed": false }
+  ]
+}
